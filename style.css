@@ -16,6 +16,7 @@
 .nav-logo{
     height: 50px;
     width: 100px;
+    
 
 }
 
@@ -24,10 +25,12 @@
     background-size: cover;
     height: 50px;
     width: 100%;
+    
 }
 
 .border{
     border: 1.5px solid transparent;
+    cursor: pointer;
 }
 
 .border:hover{
@@ -220,6 +223,7 @@
     width: 23%;
     background-color: white;
     margin: 15px;
+    cursor: pointer;
 }
 
 .box-img{
@@ -233,10 +237,17 @@
     margin-top: 1.5rem;
     margin-left: 1rem;
     margin-right: 1rem;
+    
 }
 
-.box-content p{
+
+.see-more{
     color: #007185;
+    text-decoration: none;
+}
+
+.box-content a:hover{
+    text-decoration: underline;
 }
 
 
@@ -248,6 +259,11 @@
     justify-content: center;
     color: white;
     font-size: 0.85rem;
+}
+
+.footer-panel-1 p{
+    font-size: 0.85rem;
+    cursor: pointer;
 }
 
 .footer-panel-1:hover{
